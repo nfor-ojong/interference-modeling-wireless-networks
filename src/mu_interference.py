@@ -1,7 +1,6 @@
 import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
-import os
 import scipy
 
 class modelInterference():
@@ -50,7 +49,6 @@ class modelInterference():
         plt.ylabel("Probability Density")
         plt.legend(loc="upper right")
         plt.tight_layout() # To prevent jargon appearance 
-        #plt.savefig(os.path.join(r"C:\Users\Ojong\Desktop\AIMS_PROJECTS\IM_SC_MU_Wireless_Network\plots", "gamma_vs_real.png"))
         plt.show()
     def kstest_result(self):
         # Here, we carry out the Kolmogorov-Smirnov (K-S) test to determine if the total interference experienced by a user on the channel
@@ -78,7 +76,6 @@ class modelInterference():
         plt.xlabel("Interference Values")
         plt.ylabel("Probabilities")
         plt.tight_layout()
-        #plt.savefig(os.path.join(r"C:\Users\Ojong\Desktop\AIMS_PROJECTS\IM_SC_MU_Wireless_Network\plots", "ECDF_vs_gammaCDF"))
         plt.show()
     def run_simulation(self): # Call this method in "main" to run the entire simulation after creating a class instance
         self.compute_received_powers()

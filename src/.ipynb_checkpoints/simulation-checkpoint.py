@@ -1,7 +1,6 @@
 import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
-import os
 import scipy
 
 from mu_interference import modelInterference # Import class
