@@ -1,7 +1,6 @@
 # Mathematical Modeling of Interference in a Single-Channel Multi-User Wireless Communication System
 ## Official Concept DOI
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17335752.svg)]([https://doi.org/10.5281/zenodo.17335752](https://doi.org/10.5281/zenodo.17333213))
-
+[![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.17333213)
 ## Project Overview
 In a wireless channel, aggregate interference is usually a non-stationary random process, thus modeling presents analytical challenges especially when summing non-identically distributed random variables. Our approach specifically focuses on modeling aggregate interference in a single-channel multi-user wireless communication system using the Gamma distribution equipped with moment matching to derive closed-form expressions of the probability density function (PDF) and cumulative distribution function (CDF) in terms of user and channel parameters. We further validate our derived model using a Monte Carlo simulation to demonstrate its robustness.
 
